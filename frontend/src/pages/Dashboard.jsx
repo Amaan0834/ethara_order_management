@@ -90,10 +90,10 @@ const Dashboard = () => {
                 <tbody>
                   {data?.low_stock_products.map((product) => (
                     <tr key={product.id}>
-                      <td>{product.name}</td>
-                      <td>{product.sku}</td>
-                      <td>${parseFloat(product.price).toFixed(2)}</td>
-                      <td>
+                      <td data-label="Product Name">{product.name}</td>
+                      <td data-label="SKU">{product.sku}</td>
+                      <td data-label="Price">${parseFloat(product.price).toFixed(2)}</td>
+                      <td data-label="In Stock">
                         <span className="badge badge-warning">
                           {product.quantity_in_stock} remaining
                         </span>

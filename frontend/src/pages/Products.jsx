@@ -173,11 +173,11 @@ const Products = () => {
             <tbody>
               {products.map((product) => (
                 <tr key={product.id}>
-                  <td>{product.name}</td>
-                  <td>{product.sku}</td>
-                  <td>${parseFloat(product.price).toFixed(2)}</td>
-                  <td>{product.quantity_in_stock}</td>
-                  <td>
+                  <td data-label="Name">{product.name}</td>
+                  <td data-label="SKU">{product.sku}</td>
+                  <td data-label="Price">${parseFloat(product.price).toFixed(2)}</td>
+                  <td data-label="In Stock">{product.quantity_in_stock}</td>
+                  <td data-label="Actions">
                     <div style={{ display: 'flex', gap: '8px' }}>
                       <button className="btn" onClick={() => openEditModal(product)}>Edit</button>
                       <button className="btn btn-danger" onClick={() => handleDelete(product.id)}>Delete</button>

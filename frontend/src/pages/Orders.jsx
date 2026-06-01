@@ -194,11 +194,11 @@ const Orders = () => {
             <tbody>
               {orders.map((order) => (
                 <tr key={order.id}>
-                  <td>#{order.id}</td>
-                  <td>{order.customer_name}</td>
-                  <td>${parseFloat(order.total_amount).toFixed(2)}</td>
-                  <td>{new Date(order.created_at).toLocaleString()}</td>
-                  <td>
+                  <td data-label="Order ID">#{order.id}</td>
+                  <td data-label="Customer">{order.customer_name}</td>
+                  <td data-label="Total Amount">${parseFloat(order.total_amount).toFixed(2)}</td>
+                  <td data-label="Placed At">{new Date(order.created_at).toLocaleString()}</td>
+                  <td data-label="Actions">
                     <div style={{ display: 'flex', gap: '8px' }}>
                       <button className="btn" onClick={() => openDetailsModal(order)}>Details</button>
                       <button className="btn btn-danger" onClick={() => handleDeleteOrder(order.id)}>Delete</button>
@@ -357,10 +357,10 @@ const Orders = () => {
                   <tbody>
                     {selectedOrder.items.map((item, idx) => (
                       <tr key={idx}>
-                        <td>{item.product_name}</td>
-                        <td>{item.quantity}</td>
-                        <td>${parseFloat(item.unit_price).toFixed(2)}</td>
-                        <td>${(item.quantity * parseFloat(item.unit_price)).toFixed(2)}</td>
+                        <td data-label="Product Name">{item.product_name}</td>
+                        <td data-label="Quantity">{item.quantity}</td>
+                        <td data-label="Unit Price">${parseFloat(item.unit_price).toFixed(2)}</td>
+                        <td data-label="Total">${(item.quantity * parseFloat(item.unit_price)).toFixed(2)}</td>
                       </tr>
                     ))}
                   </tbody>

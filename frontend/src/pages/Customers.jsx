@@ -136,10 +136,10 @@ const Customers = () => {
             <tbody>
               {customers.map((customer) => (
                 <tr key={customer.id}>
-                  <td>{customer.full_name}</td>
-                  <td>{customer.email}</td>
-                  <td>{customer.phone_number || '-'}</td>
-                  <td>
+                  <td data-label="Full Name">{customer.full_name}</td>
+                  <td data-label="Email">{customer.email}</td>
+                  <td data-label="Phone Number">{customer.phone_number || '-'}</td>
+                  <td data-label="Actions">
                     <button className="btn btn-danger" onClick={() => handleDelete(customer.id)}>Delete</button>
                   </td>
                 </tr>
