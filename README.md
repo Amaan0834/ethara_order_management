@@ -2,6 +2,13 @@
 
 A production-ready full-stack Inventory & Order Management System.
 
+## Project Links
+
+- **GitHub Repository**: https://github.com/Amaan0834/ethara_order_management
+- **Backend Docker Image**: https://hub.docker.com/r/amaan0834/order-management-backend
+- **Frontend Hosted URL**: https://ethara-order-management.vercel.app/
+- **Backend API Hosted URL**: https://ethara-order-management-3.onrender.com
+
 ## Tech Stack
 
 - **Backend**: Python FastAPI, SQLAlchemy ORM, PostgreSQL, Pydantic validation
